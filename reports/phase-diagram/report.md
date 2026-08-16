@@ -92,5 +92,5 @@ possibility that any monotone curve would fit equally well.
 
 ## Branches
 
-- `orx/baseline-claims-1-4-regression` — Claims 1-4 regression baseline
-- `orx/claims-5-6-three-regimes-phase-diagram` — Claims 5-6 implementation
+- `baseline/claims-1-4` — Claims 1-4 regression baseline
+- `experiment/claims-5-6-phase-diagram` — Claims 5-6 implementation

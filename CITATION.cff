@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Towards Understanding Adam Convergence on Highly Degenerate Polynomials — ICML 2026 Evidence Audit"
+message: "Please cite the paper and this independent reproduction when using its theory or evidence."
+type: software
+authors:
+  - family-names: Bai
+    given-names: Zhiwei
+  - family-names: Zhao
+    given-names: Jiajie
+  - family-names: Zhou
+    given-names: Zhangchen
+  - family-names: Xu
+    given-names: Zhi-Qin John
+  - family-names: Zhang
+    given-names: Yaoyu
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-adam-degenerate-polynomials"
+url: "https://arxiv.org/abs/2603.09581"
+date-released: 2026-08-16
+keywords:
+  - Adam
+  - degenerate polynomials
+  - optimization
+  - convergence
+  - reproducibility
+  - ICML 2026
